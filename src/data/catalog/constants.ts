@@ -1,0 +1,5 @@
+export const F1_TEAMS = 'https://www.formula1.com/en/teams'
+export const STATS_F1 = 'https://www.statsf1.com/en/default.aspx'
+export const FORIX = 'https://www.forix.com/8w/'
+export const SEASON_AS_OF = '2026-07-21'
+export const EDITORIAL_METHOD = '/methodology#images'

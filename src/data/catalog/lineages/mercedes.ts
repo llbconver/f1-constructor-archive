@@ -1,0 +1,16 @@
+import type { LineageCatalog } from '../../../types'
+import { car, era, named, ongoing, person, team, text } from '../helpers'
+
+export const mercedesCatalog: LineageCatalog = {
+  team: team('mercedes', named('Mercedes', '梅赛德斯'), '#00a19c', 1970, text('The Brackley lineage connects Tyrrell ingenuity, Brawn’s fairytale and Mercedes dominance.', '布拉克利谱系串联起泰瑞尔的巧思、布朗 GP 的童话与梅赛德斯的统治时代。'), [
+    era('tyrrell', 'Tyrrell', '泰瑞尔', 1970, 1998), era('bar', 'BAR', '英美车队', 1999, 2005), era('honda', 'Honda', '本田', 2006, 2008), era('brawn', 'Brawn GP', '布朗 GP', 2009, 2009), era('mercedes', 'Mercedes', '梅赛德斯', 2010, null),
+  ], ['tyrrell-001', 'bar-01', 'honda-ra106', 'brawn-bgp-001', 'mercedes-w05', 'mercedes-w17']),
+  cars: [
+    car({ id: 'tyrrell-001', name: 'Tyrrell 001', season: 1970, teamId: 'mercedes', eraId: 'tyrrell', constructor: named('Tyrrell', '泰瑞尔'), engine: 'Ford-Cosworth DFV V8', drivers: [person('Jackie Stewart', '杰基·斯图尔特')], summary: text('Tyrrell’s first self-built chassis turned the former Matra customer team into a constructor.', '泰瑞尔首款自制底盘，让昔日的马特拉客户车队正式成为制造商。'), stats: { races: 3 } }),
+    car({ id: 'bar-01', name: 'BAR 01', season: 1999, teamId: 'mercedes', eraId: 'bar', constructor: named('BAR', '英美车队'), engine: 'Supertec FB01 V10', drivers: [person('Jacques Villeneuve', '雅克·维伦纽夫'), person('Ricardo Zonta', '里卡多·宗塔')], summary: text('A bold commercial launch reset the Tyrrell organisation as British American Racing.', '一次大胆的商业化亮相，把泰瑞尔组织重塑为英美车队。'), stats: { races: 16 } }),
+    car({ id: 'honda-ra106', name: 'Honda RA106', season: 2006, teamId: 'mercedes', eraId: 'honda', constructor: named('Honda', '本田'), engine: 'Honda RA806E V8', drivers: [person('Jenson Button', '简森·巴顿'), person('Rubens Barrichello', '鲁本斯·巴里切罗')], summary: text('The RA106 gave Honda its only victory as a full works constructor in the modern era.', 'RA106 为现代时期以完整厂队身份参赛的本田带来了唯一一场胜利。'), stats: { races: 18, wins: 1 } }),
+    car({ id: 'brawn-bgp-001', name: 'Brawn BGP 001', season: 2009, teamId: 'mercedes', eraId: 'brawn', constructor: named('Brawn GP', '布朗 GP'), engine: 'Mercedes FO 108W V8', drivers: [person('Jenson Button', '简森·巴顿'), person('Rubens Barrichello', '鲁本斯·巴里切罗')], summary: text('Born from Honda’s withdrawn project, the BGP 001 won both championships in its only season.', 'BGP 001 源自本田退出后留下的项目，并在唯一一个赛季包揽两项世界冠军。'), stats: { races: 17, wins: 8, poles: 5, constructorsTitles: 1, driversTitles: 1 } }),
+    car({ id: 'mercedes-w05', name: 'Mercedes F1 W05 Hybrid', season: 2014, teamId: 'mercedes', eraId: 'mercedes', constructor: named('Mercedes', '梅赛德斯'), engine: 'Mercedes PU106A Hybrid', drivers: [person('Lewis Hamilton', '刘易斯·汉密尔顿'), person('Nico Rosberg', '尼科·罗斯伯格')], summary: text('The W05 defined the opening year of the hybrid era and began Mercedes’ record title run.', 'W05 定义了混合动力时代的开局，也开启了梅赛德斯破纪录的连冠征程。'), stats: { races: 19, wins: 16, poles: 18, constructorsTitles: 1, driversTitles: 1 } }),
+    ongoing({ id: 'mercedes-w17', name: 'Mercedes W17', teamId: 'mercedes', eraId: 'mercedes', constructor: named('Mercedes', '梅赛德斯'), engine: 'Mercedes', drivers: [person('George Russell', '乔治·拉塞尔'), person('Kimi Antonelli', '基米·安东内利')], summary: text('The W17 is Mercedes’ 2026 chassis and, as of the archive date, the championship leader.', 'W17 是梅赛德斯的 2026 赛车；截至资料日期，它正领跑锦标赛。') }),
+  ],
+}

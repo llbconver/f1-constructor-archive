@@ -1,0 +1,12 @@
+import type { LineageCatalog } from '../../../types'
+import { car, era, named, ongoing, person, team, text } from '../helpers'
+
+export const audiCatalog: LineageCatalog = {
+  team: team('audi', named('Audi', '奥迪'), '#f50537', 1993, text('The Hinwil team moves from Sauber’s independent roots to Audi works status in 2026.', '欣维尔车队从索伯的独立根基出发，于 2026 年转为奥迪厂队。'), [era('sauber-1', 'Sauber', '索伯', 1993, 2005), era('bmw-sauber', 'BMW Sauber', '宝马索伯', 2006, 2009), era('sauber-2', 'Sauber', '索伯', 2010, 2018), era('alfa-romeo', 'Alfa Romeo', '阿尔法·罗密欧', 2019, 2023), era('kick-sauber', 'Kick Sauber', 'Kick 索伯', 2024, 2025), era('audi', 'Audi', '奥迪', 2026, null)], ['sauber-c12', 'bmw-sauber-f1-08', 'alfa-romeo-c42', 'audi-r26']),
+  cars: [
+    car({ id: 'sauber-c12', name: 'Sauber C12', season: 1993, teamId: 'audi', eraId: 'sauber-1', constructor: named('Sauber', '索伯'), engine: 'Ilmor 2175A V10', drivers: [person('Karl Wendlinger', '卡尔·文德林格'), person('JJ Lehto', 'JJ·莱托')], summary: text('Sauber’s clean, black debut car scored points immediately and established the Hinwil base in Formula One.', '索伯简洁的黑色处子赛车立即拿到积分，并让欣维尔基地在一级方程式站稳脚跟。'), stats: { races: 16 } }),
+    car({ id: 'bmw-sauber-f1-08', name: 'BMW Sauber F1.08', season: 2008, teamId: 'audi', eraId: 'bmw-sauber', constructor: named('BMW Sauber', '宝马索伯'), engine: 'BMW P86/8 V8', drivers: [person('Robert Kubica', '罗伯特·库比卡'), person('Nick Heidfeld', '尼克·海德菲尔德')], summary: text('The F1.08 earned the Hinwil organisation its first win and briefly led both championships.', 'F1.08 为欣维尔组织赢得首胜，并一度领跑两项锦标赛。'), stats: { races: 18, wins: 1, poles: 1 } }),
+    car({ id: 'alfa-romeo-c42', name: 'Alfa Romeo C42', season: 2022, teamId: 'audi', eraId: 'alfa-romeo', constructor: named('Alfa Romeo', '阿尔法·罗密欧'), engine: 'Ferrari 066/7 V6 turbo hybrid', drivers: [person('Valtteri Bottas', '瓦尔特里·博塔斯'), person('Zhou Guanyu', '周冠宇')], summary: text('The C42 marked a lighter, stronger start to the new ground-effect regulations.', '更轻、更具竞争力的 C42，为全新地面效应规则周期带来了良好开局。'), stats: { races: 22 } }),
+    ongoing({ id: 'audi-r26', name: 'Audi R26', teamId: 'audi', eraId: 'audi', constructor: named('Audi', '奥迪'), engine: 'Audi', drivers: [person('Nico Hulkenberg', '尼科·霍肯伯格'), person('Gabriel Bortoleto', '加布里埃尔·博托莱托')], summary: text('The R26 completes Audi’s transformation of the long-running Sauber entry into a full works team.', 'R26 标志着奥迪把长期参赛的索伯实体完整转型为厂队。') }),
+  ],
+}
